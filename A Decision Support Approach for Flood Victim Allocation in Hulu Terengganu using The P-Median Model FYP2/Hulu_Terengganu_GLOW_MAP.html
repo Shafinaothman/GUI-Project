@@ -1,0 +1,1797 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_ce37cbd683cd0c17aa5ed301ec1948f2 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+
+<div style="
+
+position: fixed;
+
+bottom: 40px;
+left: 40px;
+
+width: 350px;
+height: 450px;
+
+overflow-y: auto;
+
+background-color: white;
+
+border: 3px solid black;
+
+z-index:9999;
+
+font-size:14px;
+
+padding: 15px;
+
+border-radius: 10px;
+
+box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+
+">
+
+<h3 style="margin-top:0;">
+
+Hulu Terengganu Allocation
+
+</h3>
+
+<b>Total Victims:</b> 4030
+
+<hr>
+
+
+
+    <b>Kg Peneh</b>
+
+    <br>
+
+    → Masjid Kg Peneh
+
+    <br>
+
+    Victims: 500
+
+    <hr>
+
+    
+
+    <b>Kg Lubuk Periuk</b>
+
+    <br>
+
+    → SK Lubuk Periuk
+
+    <br>
+
+    Victims: 300
+
+    <hr>
+
+    
+
+    <b>Kg Sekayu</b>
+
+    <br>
+
+    → Balai Raya Kg Cheting
+
+    <br>
+
+    Victims: 330
+
+    <hr>
+
+    
+
+    <b>Kg Cheting</b>
+
+    <br>
+
+    → Balai Raya Kg Pelandan
+
+    <br>
+
+    Victims: 230
+
+    <hr>
+
+    
+
+    <b>Kg Cheting</b>
+
+    <br>
+
+    → Balai Raya Kg Cheting
+
+    <br>
+
+    Victims: 20
+
+    <hr>
+
+    
+
+    <b>Kg Menjing</b>
+
+    <br>
+
+    → Balai Raya Kg Pelandan
+
+    <br>
+
+    Victims: 200
+
+    <hr>
+
+    
+
+    <b>Kg Matang</b>
+
+    <br>
+
+    → SMK Matang
+
+    <br>
+
+    Victims: 350
+
+    <hr>
+
+    
+
+    <b>Kg Kepah</b>
+
+    <br>
+
+    → SMK Matang
+
+    <br>
+
+    Victims: 250
+
+    <hr>
+
+    
+
+    <b>Kg Kuala Ping</b>
+
+    <br>
+
+    → Dewan Kg Tok Lawit
+
+    <br>
+
+    Victims: 300
+
+    <hr>
+
+    
+
+    <b>Kg Pengkalan Ajal</b>
+
+    <br>
+
+    → SK Kua
+
+    <br>
+
+    Victims: 230
+
+    <hr>
+
+    
+
+    <b>Kg Tengkawang</b>
+
+    <br>
+
+    → Dewan Kg Tok Lawit
+
+    <br>
+
+    Victims: 300
+
+    <hr>
+
+    
+
+    <b>Kg Tok Lawit</b>
+
+    <br>
+
+    → Dewan Kg Tok Lawit
+
+    <br>
+
+    Victims: 50
+
+    <hr>
+
+    
+
+    <b>Kg Tok Lawit</b>
+
+    <br>
+
+    → SMK Matang
+
+    <br>
+
+    Victims: 50
+
+    <hr>
+
+    
+
+    <b>Kg Bukit Tadok</b>
+
+    <br>
+
+    → SK Nibong
+
+    <br>
+
+    Victims: 195
+
+    <hr>
+
+    
+
+    <b>Kg Nibong</b>
+
+    <br>
+
+    → SK Nibong
+
+    <br>
+
+    Victims: 300
+
+    <hr>
+
+    
+
+    <b>Kg Paloh Nyior</b>
+
+    <br>
+
+    → SK Nibong
+
+    <br>
+
+    Victims: 250
+
+    <hr>
+
+    
+
+    <b>Kg Basung</b>
+
+    <br>
+
+    → Dewan Kg Tok Lawit
+
+    <br>
+
+    Victims: 175
+
+    <hr>
+
+    </div>
+    
+            <div class="folium-map" id="map_ce37cbd683cd0c17aa5ed301ec1948f2" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_ce37cbd683cd0c17aa5ed301ec1948f2 = L.map(
+                "map_ce37cbd683cd0c17aa5ed301ec1948f2",
+                {
+                    center: [5.081112, 102.97450666666667],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_b428f08c911d8ffaa34a2ccdc4f2de90 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b428f08c911d8ffaa34a2ccdc4f2de90.addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var marker_4f70ae02750ff80a49f19f6759ed14c4 = L.marker(
+                [4.88108, 103.02984],
+                {
+}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var icon_b15d17c54c54d42559db64615a9c8f4e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ea76ab9c0c44a4e5660872f0fe964cb9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1626b5ea4874d678c8057f6f765fd7b3 = $(`<div id="html_1626b5ea4874d678c8057f6f765fd7b3" style="width: 100.0%; height: 100.0%;">          <b>Masjid Kg Peneh</b>          </div>`)[0];
+                popup_ea76ab9c0c44a4e5660872f0fe964cb9.setContent(html_1626b5ea4874d678c8057f6f765fd7b3);
+            
+        
+
+        marker_4f70ae02750ff80a49f19f6759ed14c4.bindPopup(popup_ea76ab9c0c44a4e5660872f0fe964cb9)
+        ;
+
+        
+    
+    
+                marker_4f70ae02750ff80a49f19f6759ed14c4.setIcon(icon_b15d17c54c54d42559db64615a9c8f4e);
+            
+    
+            var marker_b0b297c069522023deea80e2ae0c4527 = L.marker(
+                [4.88687, 103.04358],
+                {
+}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var icon_d8be5c866699ddda37811c0785dcfa8c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_402c3ee6ffd9242f3b9019a626e02854 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3d001d6143fd9286b8adc653f833e290 = $(`<div id="html_3d001d6143fd9286b8adc653f833e290" style="width: 100.0%; height: 100.0%;">          <b>SK Lubuk Periuk</b>          </div>`)[0];
+                popup_402c3ee6ffd9242f3b9019a626e02854.setContent(html_3d001d6143fd9286b8adc653f833e290);
+            
+        
+
+        marker_b0b297c069522023deea80e2ae0c4527.bindPopup(popup_402c3ee6ffd9242f3b9019a626e02854)
+        ;
+
+        
+    
+    
+                marker_b0b297c069522023deea80e2ae0c4527.setIcon(icon_d8be5c866699ddda37811c0785dcfa8c);
+            
+    
+            var marker_9e4b8f333c63b52d9420865430cbe98f = L.marker(
+                [5.02316, 102.96806],
+                {
+}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var icon_daa10064fc7225d8b7a819ebb864e912 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_30daed23bdd517530edbd1a5b937474b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_118c5642a66a526f6b596a119ce6010d = $(`<div id="html_118c5642a66a526f6b596a119ce6010d" style="width: 100.0%; height: 100.0%;">          <b>Balai Raya Kg Kemat</b>          </div>`)[0];
+                popup_30daed23bdd517530edbd1a5b937474b.setContent(html_118c5642a66a526f6b596a119ce6010d);
+            
+        
+
+        marker_9e4b8f333c63b52d9420865430cbe98f.bindPopup(popup_30daed23bdd517530edbd1a5b937474b)
+        ;
+
+        
+    
+    
+                marker_9e4b8f333c63b52d9420865430cbe98f.setIcon(icon_daa10064fc7225d8b7a819ebb864e912);
+            
+    
+            var marker_4f1183204ae4594e54cc52760d8f0230 = L.marker(
+                [5.09796, 102.91106],
+                {
+}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var icon_8530baea6981793dcdfc2680bcb57fe8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2fe1a88eba49376f58da3c77c8cececf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1f049870299e396817595a23447abbf9 = $(`<div id="html_1f049870299e396817595a23447abbf9" style="width: 100.0%; height: 100.0%;">          <b>SK Tapah</b>          </div>`)[0];
+                popup_2fe1a88eba49376f58da3c77c8cececf.setContent(html_1f049870299e396817595a23447abbf9);
+            
+        
+
+        marker_4f1183204ae4594e54cc52760d8f0230.bindPopup(popup_2fe1a88eba49376f58da3c77c8cececf)
+        ;
+
+        
+    
+    
+                marker_4f1183204ae4594e54cc52760d8f0230.setIcon(icon_8530baea6981793dcdfc2680bcb57fe8);
+            
+    
+            var marker_b6ce2688fdbcf09890422350589ad289 = L.marker(
+                [4.99581, 102.99558],
+                {
+}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var icon_be88d1bc0743e620c739948d9636ea76 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_adf7e0e60583db30917b51a3c6b04250 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aee604722da523eb64d283197e032d68 = $(`<div id="html_aee604722da523eb64d283197e032d68" style="width: 100.0%; height: 100.0%;">          <b>Balai Raya Kg Pelandan</b>          </div>`)[0];
+                popup_adf7e0e60583db30917b51a3c6b04250.setContent(html_aee604722da523eb64d283197e032d68);
+            
+        
+
+        marker_b6ce2688fdbcf09890422350589ad289.bindPopup(popup_adf7e0e60583db30917b51a3c6b04250)
+        ;
+
+        
+    
+    
+                marker_b6ce2688fdbcf09890422350589ad289.setIcon(icon_be88d1bc0743e620c739948d9636ea76);
+            
+    
+            var marker_f2abe1fca94b47074a05000dbda7bba7 = L.marker(
+                [4.96787, 102.99788],
+                {
+}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var icon_ad05c4e48ebd29d7db4753f0cca040b8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ebfaac735c2d3d77278c67052dbc0cab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eb322d8c30a5f449a401cffd9531eaff = $(`<div id="html_eb322d8c30a5f449a401cffd9531eaff" style="width: 100.0%; height: 100.0%;">          <b>Balai Raya Kg Cheting</b>          </div>`)[0];
+                popup_ebfaac735c2d3d77278c67052dbc0cab.setContent(html_eb322d8c30a5f449a401cffd9531eaff);
+            
+        
+
+        marker_f2abe1fca94b47074a05000dbda7bba7.bindPopup(popup_ebfaac735c2d3d77278c67052dbc0cab)
+        ;
+
+        
+    
+    
+                marker_f2abe1fca94b47074a05000dbda7bba7.setIcon(icon_ad05c4e48ebd29d7db4753f0cca040b8);
+            
+    
+            var marker_d67f9f452eaf90a2101bc7184ddf4b0c = L.marker(
+                [5.16796, 102.90057],
+                {
+}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var icon_43089a27dd9cf61bf244ff8f656e1ce9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f55cd319cc82dc70ffe031d8f9a42ce8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_371e7b85fbe3df86fcf8cd7fa28d2929 = $(`<div id="html_371e7b85fbe3df86fcf8cd7fa28d2929" style="width: 100.0%; height: 100.0%;">          <b>Dewan Kg Tok Lawit</b>          </div>`)[0];
+                popup_f55cd319cc82dc70ffe031d8f9a42ce8.setContent(html_371e7b85fbe3df86fcf8cd7fa28d2929);
+            
+        
+
+        marker_d67f9f452eaf90a2101bc7184ddf4b0c.bindPopup(popup_f55cd319cc82dc70ffe031d8f9a42ce8)
+        ;
+
+        
+    
+    
+                marker_d67f9f452eaf90a2101bc7184ddf4b0c.setIcon(icon_43089a27dd9cf61bf244ff8f656e1ce9);
+            
+    
+            var marker_3182b2ef2649b584b67c53f716430434 = L.marker(
+                [4.99466, 103.06782],
+                {
+}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var icon_d560cda8737da68114944198f38c8572 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_da58ec1f8e907f7f76dda0ed770f7115 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3f72413e431a1cbbff65d67ebfe1e793 = $(`<div id="html_3f72413e431a1cbbff65d67ebfe1e793" style="width: 100.0%; height: 100.0%;">          <b>SK Kua</b>          </div>`)[0];
+                popup_da58ec1f8e907f7f76dda0ed770f7115.setContent(html_3f72413e431a1cbbff65d67ebfe1e793);
+            
+        
+
+        marker_3182b2ef2649b584b67c53f716430434.bindPopup(popup_da58ec1f8e907f7f76dda0ed770f7115)
+        ;
+
+        
+    
+    
+                marker_3182b2ef2649b584b67c53f716430434.setIcon(icon_d560cda8737da68114944198f38c8572);
+            
+    
+            var marker_222ee78e88dca1ebe68017d4940d149e = L.marker(
+                [5.15652, 102.98744],
+                {
+}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var icon_83248f8761656d67ce0e0c71536ba69d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6d32e65f321c0d4e7f605efd97023639 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d3c4fdc8c2287643c5d3d64905c17012 = $(`<div id="html_d3c4fdc8c2287643c5d3d64905c17012" style="width: 100.0%; height: 100.0%;">          <b>SK Nibong</b>          </div>`)[0];
+                popup_6d32e65f321c0d4e7f605efd97023639.setContent(html_d3c4fdc8c2287643c5d3d64905c17012);
+            
+        
+
+        marker_222ee78e88dca1ebe68017d4940d149e.bindPopup(popup_6d32e65f321c0d4e7f605efd97023639)
+        ;
+
+        
+    
+    
+                marker_222ee78e88dca1ebe68017d4940d149e.setIcon(icon_83248f8761656d67ce0e0c71536ba69d);
+            
+    
+            var marker_c2646037b44ae2c5e9503fb83449fc66 = L.marker(
+                [5.14607, 102.96355],
+                {
+}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var icon_64aea6f836ddf9992fbffe88998e0061 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "pink",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_32932b49ea0c66cd0d0dda9356235888 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2d257cf731f8a2205252eb4293e5cab1 = $(`<div id="html_2d257cf731f8a2205252eb4293e5cab1" style="width: 100.0%; height: 100.0%;">          <b>SMK Matang</b>          </div>`)[0];
+                popup_32932b49ea0c66cd0d0dda9356235888.setContent(html_2d257cf731f8a2205252eb4293e5cab1);
+            
+        
+
+        marker_c2646037b44ae2c5e9503fb83449fc66.bindPopup(popup_32932b49ea0c66cd0d0dda9356235888)
+        ;
+
+        
+    
+    
+                marker_c2646037b44ae2c5e9503fb83449fc66.setIcon(icon_64aea6f836ddf9992fbffe88998e0061);
+            
+    
+            var circle_marker_9dc72722b46212437765251e882e05ec = L.circleMarker(
+                [4.88099, 103.03073],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+        var popup_a057dc4d34939ded14adb83ba6aff4fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_697a4ea813c38d50811db32301d641af = $(`<div id="html_697a4ea813c38d50811db32301d641af" style="width: 100.0%; height: 100.0%;">          <b>Kg Peneh</b>          <br>          Victims: 500          </div>`)[0];
+                popup_a057dc4d34939ded14adb83ba6aff4fa.setContent(html_697a4ea813c38d50811db32301d641af);
+            
+        
+
+        circle_marker_9dc72722b46212437765251e882e05ec.bindPopup(popup_a057dc4d34939ded14adb83ba6aff4fa)
+        ;
+
+        
+    
+    
+            var poly_line_082dda3297c1a22de4cba39ec223d746 = L.polyline(
+                [[4.88099, 103.03073], [4.88108, 103.02984]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            poly_line_082dda3297c1a22de4cba39ec223d746.bindTooltip(
+                `<div>
+                     
+
+        <b>Kg Peneh</b>
+
+        →
+
+        <b>Masjid Kg Peneh</b>
+
+        <br>
+
+        Victims: 500
+
+        <br>
+
+        Distance: 0.10 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_3bef41946fd0d0311e78080bc1ca7d07 = L.polyline(
+                [[4.88099, 103.03073], [4.88108, 103.02984]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 14}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var circle_marker_f4248bcd74d549303da243a1652ae3b8 = L.circleMarker(
+                [4.90008, 103.05824],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+        var popup_620c634ac46428cfd7781442644b2739 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_31511542d63df07bf7daa171ca674d6a = $(`<div id="html_31511542d63df07bf7daa171ca674d6a" style="width: 100.0%; height: 100.0%;">          <b>Kg Lubuk Periuk</b>          <br>          Victims: 300          </div>`)[0];
+                popup_620c634ac46428cfd7781442644b2739.setContent(html_31511542d63df07bf7daa171ca674d6a);
+            
+        
+
+        circle_marker_f4248bcd74d549303da243a1652ae3b8.bindPopup(popup_620c634ac46428cfd7781442644b2739)
+        ;
+
+        
+    
+    
+            var poly_line_2581810ac5f619f4d1ccbfa714446319 = L.polyline(
+                [[4.90008, 103.05824], [4.88687, 103.04358]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            poly_line_2581810ac5f619f4d1ccbfa714446319.bindTooltip(
+                `<div>
+                     
+
+        <b>Kg Lubuk Periuk</b>
+
+        →
+
+        <b>SK Lubuk Periuk</b>
+
+        <br>
+
+        Victims: 300
+
+        <br>
+
+        Distance: 2.19 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_3279cc0335f7594a4b2f229052f581c2 = L.polyline(
+                [[4.90008, 103.05824], [4.88687, 103.04358]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 14}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var circle_marker_cc220757ce6e5d2ada2c60aecc91df0c = L.circleMarker(
+                [4.96752, 102.9705],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+        var popup_8c926d9282aa74727ff4c108a50efc19 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f62bb3f3e4ce22c36a09a2209e19fa20 = $(`<div id="html_f62bb3f3e4ce22c36a09a2209e19fa20" style="width: 100.0%; height: 100.0%;">          <b>Kg Sekayu</b>          <br>          Victims: 330          </div>`)[0];
+                popup_8c926d9282aa74727ff4c108a50efc19.setContent(html_f62bb3f3e4ce22c36a09a2209e19fa20);
+            
+        
+
+        circle_marker_cc220757ce6e5d2ada2c60aecc91df0c.bindPopup(popup_8c926d9282aa74727ff4c108a50efc19)
+        ;
+
+        
+    
+    
+            var poly_line_74ed227689c41120cf5bf5f56f29adee = L.polyline(
+                [[4.96752, 102.9705], [4.96787, 102.99788]],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "darkred", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            poly_line_74ed227689c41120cf5bf5f56f29adee.bindTooltip(
+                `<div>
+                     
+
+        <b>Kg Sekayu</b>
+
+        →
+
+        <b>Balai Raya Kg Cheting</b>
+
+        <br>
+
+        Victims: 330
+
+        <br>
+
+        Distance: 3.04 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_a64fae5206d6b0f0fac474955ca07f9c = L.polyline(
+                [[4.96752, 102.9705], [4.96787, 102.99788]],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "darkred", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 14}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var circle_marker_37e5563e6a5c4d885dd5b58d1cc60f58 = L.circleMarker(
+                [4.96867, 102.99811],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+        var popup_5d4daa853beefbfc4e9d434834df5516 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_92cdbef06eceda212886cd07d50dd3df = $(`<div id="html_92cdbef06eceda212886cd07d50dd3df" style="width: 100.0%; height: 100.0%;">          <b>Kg Cheting</b>          <br>          Victims: 230          </div>`)[0];
+                popup_5d4daa853beefbfc4e9d434834df5516.setContent(html_92cdbef06eceda212886cd07d50dd3df);
+            
+        
+
+        circle_marker_37e5563e6a5c4d885dd5b58d1cc60f58.bindPopup(popup_5d4daa853beefbfc4e9d434834df5516)
+        ;
+
+        
+    
+    
+            var poly_line_b03cd52e14a229ab3e19f7cd00dba87f = L.polyline(
+                [[4.96867, 102.99811], [4.99581, 102.99558]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            poly_line_b03cd52e14a229ab3e19f7cd00dba87f.bindTooltip(
+                `<div>
+                     
+
+        <b>Kg Cheting</b>
+
+        →
+
+        <b>Balai Raya Kg Pelandan</b>
+
+        <br>
+
+        Victims: 230
+
+        <br>
+
+        Distance: 3.01 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_84bfc7e6f54fa29bdc4b69965db94882 = L.polyline(
+                [[4.96867, 102.99811], [4.99581, 102.99558]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 14}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var circle_marker_4a38239c35f54249d46365e54773ff42 = L.circleMarker(
+                [4.96867, 102.99811],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+        var popup_344f66a6b6139abed4f99a218ff1323a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d82850b5788f218af23d1ab7dfabc11e = $(`<div id="html_d82850b5788f218af23d1ab7dfabc11e" style="width: 100.0%; height: 100.0%;">          <b>Kg Cheting</b>          <br>          Victims: 20          </div>`)[0];
+                popup_344f66a6b6139abed4f99a218ff1323a.setContent(html_d82850b5788f218af23d1ab7dfabc11e);
+            
+        
+
+        circle_marker_4a38239c35f54249d46365e54773ff42.bindPopup(popup_344f66a6b6139abed4f99a218ff1323a)
+        ;
+
+        
+    
+    
+            var poly_line_797ca5383cd5a990a7406c1bc036d554 = L.polyline(
+                [[4.96867, 102.99811], [4.96787, 102.99788]],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "darkred", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            poly_line_797ca5383cd5a990a7406c1bc036d554.bindTooltip(
+                `<div>
+                     
+
+        <b>Kg Cheting</b>
+
+        →
+
+        <b>Balai Raya Kg Cheting</b>
+
+        <br>
+
+        Victims: 20
+
+        <br>
+
+        Distance: 0.09 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_d723a4994530f7a386b6d860b971f643 = L.polyline(
+                [[4.96867, 102.99811], [4.96787, 102.99788]],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "darkred", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 14}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var circle_marker_0f27eb4eb99593afa7c397e5c3095d74 = L.circleMarker(
+                [5.01821, 102.992],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+        var popup_077bbff609e45a06a06bc6160d9d08d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f8938eaddd129583e47b0b7d0c53aab4 = $(`<div id="html_f8938eaddd129583e47b0b7d0c53aab4" style="width: 100.0%; height: 100.0%;">          <b>Kg Menjing</b>          <br>          Victims: 200          </div>`)[0];
+                popup_077bbff609e45a06a06bc6160d9d08d8.setContent(html_f8938eaddd129583e47b0b7d0c53aab4);
+            
+        
+
+        circle_marker_0f27eb4eb99593afa7c397e5c3095d74.bindPopup(popup_077bbff609e45a06a06bc6160d9d08d8)
+        ;
+
+        
+    
+    
+            var poly_line_b5f8a8f121d57bc2b7de70a6249956f5 = L.polyline(
+                [[5.01821, 102.992], [4.99581, 102.99558]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            poly_line_b5f8a8f121d57bc2b7de70a6249956f5.bindTooltip(
+                `<div>
+                     
+
+        <b>Kg Menjing</b>
+
+        →
+
+        <b>Balai Raya Kg Pelandan</b>
+
+        <br>
+
+        Victims: 200
+
+        <br>
+
+        Distance: 2.51 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_384f16814dfdcdcd63077ebb50b59064 = L.polyline(
+                [[5.01821, 102.992], [4.99581, 102.99558]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 14}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var circle_marker_891290b86a60150bbc0519e77744f328 = L.circleMarker(
+                [5.14732, 102.96081],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+        var popup_2aea3e6de622cbdff06af1db2f29a5ba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_72a2df416bbfb7ab0a24ac28013f3ef1 = $(`<div id="html_72a2df416bbfb7ab0a24ac28013f3ef1" style="width: 100.0%; height: 100.0%;">          <b>Kg Matang</b>          <br>          Victims: 350          </div>`)[0];
+                popup_2aea3e6de622cbdff06af1db2f29a5ba.setContent(html_72a2df416bbfb7ab0a24ac28013f3ef1);
+            
+        
+
+        circle_marker_891290b86a60150bbc0519e77744f328.bindPopup(popup_2aea3e6de622cbdff06af1db2f29a5ba)
+        ;
+
+        
+    
+    
+            var poly_line_43e1c14355f4469aef23ed002c147b4a = L.polyline(
+                [[5.14732, 102.96081], [5.14607, 102.96355]],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "pink", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            poly_line_43e1c14355f4469aef23ed002c147b4a.bindTooltip(
+                `<div>
+                     
+
+        <b>Kg Matang</b>
+
+        →
+
+        <b>SMK Matang</b>
+
+        <br>
+
+        Victims: 350
+
+        <br>
+
+        Distance: 0.33 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_5b086bbaa3971fd9fd439e94a6b5245b = L.polyline(
+                [[5.14732, 102.96081], [5.14607, 102.96355]],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "pink", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 14}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var circle_marker_02d9aeb3c4cbd3fb6d00611057a6e3c0 = L.circleMarker(
+                [5.14669, 102.94883],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+        var popup_0f56b0c8caa223671a7159ca46ded627 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_41639fa914ae1be36b49e0f0469d9232 = $(`<div id="html_41639fa914ae1be36b49e0f0469d9232" style="width: 100.0%; height: 100.0%;">          <b>Kg Kepah</b>          <br>          Victims: 250          </div>`)[0];
+                popup_0f56b0c8caa223671a7159ca46ded627.setContent(html_41639fa914ae1be36b49e0f0469d9232);
+            
+        
+
+        circle_marker_02d9aeb3c4cbd3fb6d00611057a6e3c0.bindPopup(popup_0f56b0c8caa223671a7159ca46ded627)
+        ;
+
+        
+    
+    
+            var poly_line_56dc85b3abd3f7c57693fbb208c7c84c = L.polyline(
+                [[5.14669, 102.94883], [5.14607, 102.96355]],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "pink", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            poly_line_56dc85b3abd3f7c57693fbb208c7c84c.bindTooltip(
+                `<div>
+                     
+
+        <b>Kg Kepah</b>
+
+        →
+
+        <b>SMK Matang</b>
+
+        <br>
+
+        Victims: 250
+
+        <br>
+
+        Distance: 1.63 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_ab538b25e577ddb98c8a8303e44c867b = L.polyline(
+                [[5.14669, 102.94883], [5.14607, 102.96355]],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "pink", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 14}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var circle_marker_49c49fbda8f07da6460b7d9ed28fe884 = L.circleMarker(
+                [5.16259, 102.91316],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+        var popup_853425ea43275b798b02a0a33866e1a2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_97e91fe8465b77b466ae80ad2f16a923 = $(`<div id="html_97e91fe8465b77b466ae80ad2f16a923" style="width: 100.0%; height: 100.0%;">          <b>Kg Kuala Ping</b>          <br>          Victims: 300          </div>`)[0];
+                popup_853425ea43275b798b02a0a33866e1a2.setContent(html_97e91fe8465b77b466ae80ad2f16a923);
+            
+        
+
+        circle_marker_49c49fbda8f07da6460b7d9ed28fe884.bindPopup(popup_853425ea43275b798b02a0a33866e1a2)
+        ;
+
+        
+    
+    
+            var poly_line_1078f33eca8d6d56de9a1e557af50bc6 = L.polyline(
+                [[5.16259, 102.91316], [5.16796, 102.90057]],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "cadetblue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            poly_line_1078f33eca8d6d56de9a1e557af50bc6.bindTooltip(
+                `<div>
+                     
+
+        <b>Kg Kuala Ping</b>
+
+        →
+
+        <b>Dewan Kg Tok Lawit</b>
+
+        <br>
+
+        Victims: 300
+
+        <br>
+
+        Distance: 1.52 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_09dc87e79a7023d59776db53ca111b78 = L.polyline(
+                [[5.16259, 102.91316], [5.16796, 102.90057]],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "cadetblue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 14}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var circle_marker_44590f371ee6cc621df7d8ddcb930357 = L.circleMarker(
+                [4.99238, 103.06763],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+        var popup_2b1f1d95ba448b76080958fcafa2459e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4ff639bc2dc275b30f388d8118f7847e = $(`<div id="html_4ff639bc2dc275b30f388d8118f7847e" style="width: 100.0%; height: 100.0%;">          <b>Kg Pengkalan Ajal</b>          <br>          Victims: 230          </div>`)[0];
+                popup_2b1f1d95ba448b76080958fcafa2459e.setContent(html_4ff639bc2dc275b30f388d8118f7847e);
+            
+        
+
+        circle_marker_44590f371ee6cc621df7d8ddcb930357.bindPopup(popup_2b1f1d95ba448b76080958fcafa2459e)
+        ;
+
+        
+    
+    
+            var poly_line_5f23a18bcca0c70158c0d55bf06074ad = L.polyline(
+                [[4.99238, 103.06763], [4.99466, 103.06782]],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "darkgreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            poly_line_5f23a18bcca0c70158c0d55bf06074ad.bindTooltip(
+                `<div>
+                     
+
+        <b>Kg Pengkalan Ajal</b>
+
+        →
+
+        <b>SK Kua</b>
+
+        <br>
+
+        Victims: 230
+
+        <br>
+
+        Distance: 0.25 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_1f8b2d602e0c25efd9df30bce8df819f = L.polyline(
+                [[4.99238, 103.06763], [4.99466, 103.06782]],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "darkgreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 14}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var circle_marker_a367074bd977646af52b0f25d1a6f122 = L.circleMarker(
+                [5.16421, 102.92788],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+        var popup_2bcbf46b7caf86153d82d0737385b350 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a9dbf38ec1499b9fb95d10be24414b39 = $(`<div id="html_a9dbf38ec1499b9fb95d10be24414b39" style="width: 100.0%; height: 100.0%;">          <b>Kg Tengkawang</b>          <br>          Victims: 300          </div>`)[0];
+                popup_2bcbf46b7caf86153d82d0737385b350.setContent(html_a9dbf38ec1499b9fb95d10be24414b39);
+            
+        
+
+        circle_marker_a367074bd977646af52b0f25d1a6f122.bindPopup(popup_2bcbf46b7caf86153d82d0737385b350)
+        ;
+
+        
+    
+    
+            var poly_line_1004f129db97e9aee436c323561123ce = L.polyline(
+                [[5.16421, 102.92788], [5.16796, 102.90057]],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "cadetblue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            poly_line_1004f129db97e9aee436c323561123ce.bindTooltip(
+                `<div>
+                     
+
+        <b>Kg Tengkawang</b>
+
+        →
+
+        <b>Dewan Kg Tok Lawit</b>
+
+        <br>
+
+        Victims: 300
+
+        <br>
+
+        Distance: 3.06 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_8e18bcec24f77366a84beb210e2512fa = L.polyline(
+                [[5.16421, 102.92788], [5.16796, 102.90057]],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "cadetblue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 14}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var circle_marker_5ae82293d518600d8dcbf618b1d1c230 = L.circleMarker(
+                [5.16512, 102.90154],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+        var popup_cdd21a13bb22d49417b7a90646e0031c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d337093d9c2b1059cb1011439526a94 = $(`<div id="html_8d337093d9c2b1059cb1011439526a94" style="width: 100.0%; height: 100.0%;">          <b>Kg Tok Lawit</b>          <br>          Victims: 50          </div>`)[0];
+                popup_cdd21a13bb22d49417b7a90646e0031c.setContent(html_8d337093d9c2b1059cb1011439526a94);
+            
+        
+
+        circle_marker_5ae82293d518600d8dcbf618b1d1c230.bindPopup(popup_cdd21a13bb22d49417b7a90646e0031c)
+        ;
+
+        
+    
+    
+            var poly_line_180ba99c237002ae6ca193057ebe4e67 = L.polyline(
+                [[5.16512, 102.90154], [5.16796, 102.90057]],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "cadetblue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            poly_line_180ba99c237002ae6ca193057ebe4e67.bindTooltip(
+                `<div>
+                     
+
+        <b>Kg Tok Lawit</b>
+
+        →
+
+        <b>Dewan Kg Tok Lawit</b>
+
+        <br>
+
+        Victims: 50
+
+        <br>
+
+        Distance: 0.33 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_5621afe906e8a8509ce89518f5e7926d = L.polyline(
+                [[5.16512, 102.90154], [5.16796, 102.90057]],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "cadetblue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 14}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var circle_marker_9be62d3152f8a18d8167ade66928c2dd = L.circleMarker(
+                [5.16512, 102.90154],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+        var popup_bf1912c0b93fefd7c9c5e3f5649bc500 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_105d20148908ccfbccdbae8b359fd00b = $(`<div id="html_105d20148908ccfbccdbae8b359fd00b" style="width: 100.0%; height: 100.0%;">          <b>Kg Tok Lawit</b>          <br>          Victims: 50          </div>`)[0];
+                popup_bf1912c0b93fefd7c9c5e3f5649bc500.setContent(html_105d20148908ccfbccdbae8b359fd00b);
+            
+        
+
+        circle_marker_9be62d3152f8a18d8167ade66928c2dd.bindPopup(popup_bf1912c0b93fefd7c9c5e3f5649bc500)
+        ;
+
+        
+    
+    
+            var poly_line_ab04f749367bfa5cd4b4a93c921db89f = L.polyline(
+                [[5.16512, 102.90154], [5.14607, 102.96355]],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "pink", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            poly_line_ab04f749367bfa5cd4b4a93c921db89f.bindTooltip(
+                `<div>
+                     
+
+        <b>Kg Tok Lawit</b>
+
+        →
+
+        <b>SMK Matang</b>
+
+        <br>
+
+        Victims: 50
+
+        <br>
+
+        Distance: 7.19 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_6c27571eac937e56d9555ae5edf8c438 = L.polyline(
+                [[5.16512, 102.90154], [5.14607, 102.96355]],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "pink", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 14}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var circle_marker_684c767b748647e52ae3f2a94da2b1af = L.circleMarker(
+                [5.18513, 103.0039],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+        var popup_e3b033fcdc2b6d135e8cddd780df8a9a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_81a6af0d014d399459bb28fd4e7d414d = $(`<div id="html_81a6af0d014d399459bb28fd4e7d414d" style="width: 100.0%; height: 100.0%;">          <b>Kg Bukit Tadok</b>          <br>          Victims: 195          </div>`)[0];
+                popup_e3b033fcdc2b6d135e8cddd780df8a9a.setContent(html_81a6af0d014d399459bb28fd4e7d414d);
+            
+        
+
+        circle_marker_684c767b748647e52ae3f2a94da2b1af.bindPopup(popup_e3b033fcdc2b6d135e8cddd780df8a9a)
+        ;
+
+        
+    
+    
+            var poly_line_8c761fc717276d0f2658a44e06ea2df1 = L.polyline(
+                [[5.18513, 103.0039], [5.15652, 102.98744]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            poly_line_8c761fc717276d0f2658a44e06ea2df1.bindTooltip(
+                `<div>
+                     
+
+        <b>Kg Bukit Tadok</b>
+
+        →
+
+        <b>SK Nibong</b>
+
+        <br>
+
+        Victims: 195
+
+        <br>
+
+        Distance: 3.65 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_590cf29d88c8750b18275098839f0073 = L.polyline(
+                [[5.18513, 103.0039], [5.15652, 102.98744]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 14}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var circle_marker_d79d9385f900eed35490cb6a1ab81f7f = L.circleMarker(
+                [5.16309, 102.99213],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+        var popup_b3e609d41ed83af69667611e40cd85f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cd5dda0d261313d34e2d76c1caf94ae6 = $(`<div id="html_cd5dda0d261313d34e2d76c1caf94ae6" style="width: 100.0%; height: 100.0%;">          <b>Kg Nibong</b>          <br>          Victims: 300          </div>`)[0];
+                popup_b3e609d41ed83af69667611e40cd85f8.setContent(html_cd5dda0d261313d34e2d76c1caf94ae6);
+            
+        
+
+        circle_marker_d79d9385f900eed35490cb6a1ab81f7f.bindPopup(popup_b3e609d41ed83af69667611e40cd85f8)
+        ;
+
+        
+    
+    
+            var poly_line_b7361cd706cc6f9b63adda2f006f4d14 = L.polyline(
+                [[5.16309, 102.99213], [5.15652, 102.98744]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            poly_line_b7361cd706cc6f9b63adda2f006f4d14.bindTooltip(
+                `<div>
+                     
+
+        <b>Kg Nibong</b>
+
+        →
+
+        <b>SK Nibong</b>
+
+        <br>
+
+        Victims: 300
+
+        <br>
+
+        Distance: 0.89 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_cff0e20ff3cb93be70a613f4e4ab8ea0 = L.polyline(
+                [[5.16309, 102.99213], [5.15652, 102.98744]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 14}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var circle_marker_03ef0d19374f40b5b4da8ecbd42ae77b = L.circleMarker(
+                [5.16927, 103.01151],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+        var popup_efd64b8bcd8d29c0098f8498d2a3cb10 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_615e3b8c4b669daa44f8e83cfdb9dbce = $(`<div id="html_615e3b8c4b669daa44f8e83cfdb9dbce" style="width: 100.0%; height: 100.0%;">          <b>Kg Paloh Nyior</b>          <br>          Victims: 250          </div>`)[0];
+                popup_efd64b8bcd8d29c0098f8498d2a3cb10.setContent(html_615e3b8c4b669daa44f8e83cfdb9dbce);
+            
+        
+
+        circle_marker_03ef0d19374f40b5b4da8ecbd42ae77b.bindPopup(popup_efd64b8bcd8d29c0098f8498d2a3cb10)
+        ;
+
+        
+    
+    
+            var poly_line_eb091b21618b053109bc1f610afc1bdf = L.polyline(
+                [[5.16927, 103.01151], [5.15652, 102.98744]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            poly_line_eb091b21618b053109bc1f610afc1bdf.bindTooltip(
+                `<div>
+                     
+
+        <b>Kg Paloh Nyior</b>
+
+        →
+
+        <b>SK Nibong</b>
+
+        <br>
+
+        Victims: 250
+
+        <br>
+
+        Distance: 3.02 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_14f269dd14487f53af098a469adf33a6 = L.polyline(
+                [[5.16927, 103.01151], [5.15652, 102.98744]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 14}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            var circle_marker_8532c055f25668173e9e00e0610d57cf = L.circleMarker(
+                [5.18541, 102.84063],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+        var popup_a8b4455afd0a2210991a8cd904af8274 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_093ff6d507ffe7881dc41df61f6df640 = $(`<div id="html_093ff6d507ffe7881dc41df61f6df640" style="width: 100.0%; height: 100.0%;">          <b>Kg Basung</b>          <br>          Victims: 175          </div>`)[0];
+                popup_a8b4455afd0a2210991a8cd904af8274.setContent(html_093ff6d507ffe7881dc41df61f6df640);
+            
+        
+
+        circle_marker_8532c055f25668173e9e00e0610d57cf.bindPopup(popup_a8b4455afd0a2210991a8cd904af8274)
+        ;
+
+        
+    
+    
+            var poly_line_7f9547c99bfde7d02c6d1818f6fed2cd = L.polyline(
+                [[5.18541, 102.84063], [5.16796, 102.90057]],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "cadetblue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+    
+            poly_line_7f9547c99bfde7d02c6d1818f6fed2cd.bindTooltip(
+                `<div>
+                     
+
+        <b>Kg Basung</b>
+
+        →
+
+        <b>Dewan Kg Tok Lawit</b>
+
+        <br>
+
+        Victims: 175
+
+        <br>
+
+        Distance: 6.92 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_8769980b75f351e682eada28b890bfc8 = L.polyline(
+                [[5.18541, 102.84063], [5.16796, 102.90057]],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "cadetblue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 14}
+            ).addTo(map_ce37cbd683cd0c17aa5ed301ec1948f2);
+        
+</script>
+</html>

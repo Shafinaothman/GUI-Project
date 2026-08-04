@@ -1,0 +1,1916 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_75940b47b093cf0ac409e7d37e3e7902 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+
+<div style="
+
+position: fixed;
+
+bottom: 40px;
+left: 40px;
+
+width: 350px;
+height: 450px;
+
+overflow-y: auto;
+
+background-color: white;
+
+border: 3px solid black;
+
+z-index:9999;
+
+font-size:14px;
+
+padding: 15px;
+
+border-radius: 10px;
+
+box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+
+">
+
+<h3 style="margin-top:0;">
+
+Hulu Terengganu Allocation
+
+</h3>
+
+<b>Total Victims:</b> 4030
+
+<hr>
+
+
+
+    <b>Kg Peneh</b>
+
+    <br>
+
+    → Masjid Kg Peneh
+
+    <br>
+
+    Victims: 500
+
+    <hr>
+
+    
+
+    <b>Kg Lubuk Periuk</b>
+
+    <br>
+
+    → SK Lubuk Periuk
+
+    <br>
+
+    Victims: 300
+
+    <hr>
+
+    
+
+    <b>Kg Sekayu</b>
+
+    <br>
+
+    → Balai Raya Kg Cheting
+
+    <br>
+
+    Victims: 330
+
+    <hr>
+
+    
+
+    <b>Kg Cheting</b>
+
+    <br>
+
+    → Balai Raya Kg Pelandan
+
+    <br>
+
+    Victims: 230
+
+    <hr>
+
+    
+
+    <b>Kg Cheting</b>
+
+    <br>
+
+    → Balai Raya Kg Cheting
+
+    <br>
+
+    Victims: 20
+
+    <hr>
+
+    
+
+    <b>Kg Menjing</b>
+
+    <br>
+
+    → Balai Raya Kg Pelandan
+
+    <br>
+
+    Victims: 200
+
+    <hr>
+
+    
+
+    <b>Kg Matang</b>
+
+    <br>
+
+    → SMK Matang
+
+    <br>
+
+    Victims: 350
+
+    <hr>
+
+    
+
+    <b>Kg Kepah</b>
+
+    <br>
+
+    → SMK Matang
+
+    <br>
+
+    Victims: 250
+
+    <hr>
+
+    
+
+    <b>Kg Kuala Ping</b>
+
+    <br>
+
+    → Dewan Kg Tok Lawit
+
+    <br>
+
+    Victims: 300
+
+    <hr>
+
+    
+
+    <b>Kg Pengkalan Ajal</b>
+
+    <br>
+
+    → SK Kua
+
+    <br>
+
+    Victims: 230
+
+    <hr>
+
+    
+
+    <b>Kg Tengkawang</b>
+
+    <br>
+
+    → Dewan Kg Tok Lawit
+
+    <br>
+
+    Victims: 300
+
+    <hr>
+
+    
+
+    <b>Kg Tok Lawit</b>
+
+    <br>
+
+    → Dewan Kg Tok Lawit
+
+    <br>
+
+    Victims: 50
+
+    <hr>
+
+    
+
+    <b>Kg Tok Lawit</b>
+
+    <br>
+
+    → SMK Matang
+
+    <br>
+
+    Victims: 50
+
+    <hr>
+
+    
+
+    <b>Kg Bukit Tadok</b>
+
+    <br>
+
+    → SK Nibong
+
+    <br>
+
+    Victims: 195
+
+    <hr>
+
+    
+
+    <b>Kg Nibong</b>
+
+    <br>
+
+    → SK Nibong
+
+    <br>
+
+    Victims: 300
+
+    <hr>
+
+    
+
+    <b>Kg Paloh Nyior</b>
+
+    <br>
+
+    → SK Nibong
+
+    <br>
+
+    Victims: 250
+
+    <hr>
+
+    
+
+    <b>Kg Basung</b>
+
+    <br>
+
+    → Dewan Kg Tok Lawit
+
+    <br>
+
+    Victims: 175
+
+    <hr>
+
+    </div>
+    
+            <div class="folium-map" id="map_75940b47b093cf0ac409e7d37e3e7902" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_75940b47b093cf0ac409e7d37e3e7902 = L.map(
+                "map_75940b47b093cf0ac409e7d37e3e7902",
+                {
+                    center: [5.081112, 102.97450666666667],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_8b6366c2b85e8471738f022aa846cc57 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_8b6366c2b85e8471738f022aa846cc57.addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_b89c675dee2250eeb1a26e80351410af = L.marker(
+                [4.88108, 103.02984],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var icon_66caa335a3438bcfa2de6ce3ec3b6652 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d35ba6d18075a87119d7edc3a5b860ed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2c1e4ee7ff496b8be0b5936fdc8ff111 = $(`<div id="html_2c1e4ee7ff496b8be0b5936fdc8ff111" style="width: 100.0%; height: 100.0%;">          <b>Masjid Kg Peneh</b>          </div>`)[0];
+                popup_d35ba6d18075a87119d7edc3a5b860ed.setContent(html_2c1e4ee7ff496b8be0b5936fdc8ff111);
+            
+        
+
+        marker_b89c675dee2250eeb1a26e80351410af.bindPopup(popup_d35ba6d18075a87119d7edc3a5b860ed)
+        ;
+
+        
+    
+    
+                marker_b89c675dee2250eeb1a26e80351410af.setIcon(icon_66caa335a3438bcfa2de6ce3ec3b6652);
+            
+    
+            var marker_648116d4146eac06c687cc26e491760d = L.marker(
+                [4.88687, 103.04358],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var icon_0093e911697046c71e5468e929091bfc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8dec26c59c7ebdced2a3ffd535e309e7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_65ebbc0c9df7796bc4756994fc709eb8 = $(`<div id="html_65ebbc0c9df7796bc4756994fc709eb8" style="width: 100.0%; height: 100.0%;">          <b>SK Lubuk Periuk</b>          </div>`)[0];
+                popup_8dec26c59c7ebdced2a3ffd535e309e7.setContent(html_65ebbc0c9df7796bc4756994fc709eb8);
+            
+        
+
+        marker_648116d4146eac06c687cc26e491760d.bindPopup(popup_8dec26c59c7ebdced2a3ffd535e309e7)
+        ;
+
+        
+    
+    
+                marker_648116d4146eac06c687cc26e491760d.setIcon(icon_0093e911697046c71e5468e929091bfc);
+            
+    
+            var marker_379c6042db5ec42c88cb35ec60d3f935 = L.marker(
+                [5.02316, 102.96806],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var icon_335544e7c81da5d1d6c16f3f30846ebd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9e927cc3082558fd5e5b63648f1e35aa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_94b55b0ebcabd866534eaa0914b0552e = $(`<div id="html_94b55b0ebcabd866534eaa0914b0552e" style="width: 100.0%; height: 100.0%;">          <b>Balai Raya Kg Kemat</b>          </div>`)[0];
+                popup_9e927cc3082558fd5e5b63648f1e35aa.setContent(html_94b55b0ebcabd866534eaa0914b0552e);
+            
+        
+
+        marker_379c6042db5ec42c88cb35ec60d3f935.bindPopup(popup_9e927cc3082558fd5e5b63648f1e35aa)
+        ;
+
+        
+    
+    
+                marker_379c6042db5ec42c88cb35ec60d3f935.setIcon(icon_335544e7c81da5d1d6c16f3f30846ebd);
+            
+    
+            var marker_ee81cedf2ab411ffd50e59749423d098 = L.marker(
+                [5.09796, 102.91106],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var icon_490596ca7e9d3ba6c25e6091a0a25ad8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_967384f62c9dce0f1013ed816f6bc4d7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f63491d4475c8bf6aecb06870f89abc5 = $(`<div id="html_f63491d4475c8bf6aecb06870f89abc5" style="width: 100.0%; height: 100.0%;">          <b>SK Tapah</b>          </div>`)[0];
+                popup_967384f62c9dce0f1013ed816f6bc4d7.setContent(html_f63491d4475c8bf6aecb06870f89abc5);
+            
+        
+
+        marker_ee81cedf2ab411ffd50e59749423d098.bindPopup(popup_967384f62c9dce0f1013ed816f6bc4d7)
+        ;
+
+        
+    
+    
+                marker_ee81cedf2ab411ffd50e59749423d098.setIcon(icon_490596ca7e9d3ba6c25e6091a0a25ad8);
+            
+    
+            var marker_66340e55437f3dbc9e50caf7066c07f8 = L.marker(
+                [4.99581, 102.99558],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var icon_5bc9fe23930ad3806542b04c1e703a04 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_25f1afe249d81854131eef01594d28a1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_38ac7d7d3f156ae210ed5e8e126186ed = $(`<div id="html_38ac7d7d3f156ae210ed5e8e126186ed" style="width: 100.0%; height: 100.0%;">          <b>Balai Raya Kg Pelandan</b>          </div>`)[0];
+                popup_25f1afe249d81854131eef01594d28a1.setContent(html_38ac7d7d3f156ae210ed5e8e126186ed);
+            
+        
+
+        marker_66340e55437f3dbc9e50caf7066c07f8.bindPopup(popup_25f1afe249d81854131eef01594d28a1)
+        ;
+
+        
+    
+    
+                marker_66340e55437f3dbc9e50caf7066c07f8.setIcon(icon_5bc9fe23930ad3806542b04c1e703a04);
+            
+    
+            var marker_075b1f98ac67705a89d7e813dea57cfa = L.marker(
+                [4.96787, 102.99788],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var icon_b66950a8d4a038ff6af54461495c32df = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c7d5ff09906485711079963af9af410e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dbc8f688dce5200066ddb51d886934c1 = $(`<div id="html_dbc8f688dce5200066ddb51d886934c1" style="width: 100.0%; height: 100.0%;">          <b>Balai Raya Kg Cheting</b>          </div>`)[0];
+                popup_c7d5ff09906485711079963af9af410e.setContent(html_dbc8f688dce5200066ddb51d886934c1);
+            
+        
+
+        marker_075b1f98ac67705a89d7e813dea57cfa.bindPopup(popup_c7d5ff09906485711079963af9af410e)
+        ;
+
+        
+    
+    
+                marker_075b1f98ac67705a89d7e813dea57cfa.setIcon(icon_b66950a8d4a038ff6af54461495c32df);
+            
+    
+            var marker_f9ef79c8633136c51241b13143263caf = L.marker(
+                [5.16796, 102.90057],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var icon_f11ed179456e3d0356ff86e3ad510510 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_df22a50df494ff42836d4d8242793d4d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d78f5205cb35230570f2421ff7da06fe = $(`<div id="html_d78f5205cb35230570f2421ff7da06fe" style="width: 100.0%; height: 100.0%;">          <b>Dewan Kg Tok Lawit</b>          </div>`)[0];
+                popup_df22a50df494ff42836d4d8242793d4d.setContent(html_d78f5205cb35230570f2421ff7da06fe);
+            
+        
+
+        marker_f9ef79c8633136c51241b13143263caf.bindPopup(popup_df22a50df494ff42836d4d8242793d4d)
+        ;
+
+        
+    
+    
+                marker_f9ef79c8633136c51241b13143263caf.setIcon(icon_f11ed179456e3d0356ff86e3ad510510);
+            
+    
+            var marker_43137bc8441cc0c0749fcbde8f48bdb9 = L.marker(
+                [4.99466, 103.06782],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var icon_6b803497064c9ebc0f036258cba0f3df = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f4aed8be16e0541f3d7fd2b18c01e6aa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9874a10847351bfe2e932bb1f91264f2 = $(`<div id="html_9874a10847351bfe2e932bb1f91264f2" style="width: 100.0%; height: 100.0%;">          <b>SK Kua</b>          </div>`)[0];
+                popup_f4aed8be16e0541f3d7fd2b18c01e6aa.setContent(html_9874a10847351bfe2e932bb1f91264f2);
+            
+        
+
+        marker_43137bc8441cc0c0749fcbde8f48bdb9.bindPopup(popup_f4aed8be16e0541f3d7fd2b18c01e6aa)
+        ;
+
+        
+    
+    
+                marker_43137bc8441cc0c0749fcbde8f48bdb9.setIcon(icon_6b803497064c9ebc0f036258cba0f3df);
+            
+    
+            var marker_49e0f72aeaddac4625673062cad0ea5e = L.marker(
+                [5.15652, 102.98744],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var icon_c4ae4bba8a6dd17358d6c88bcb3c0fdb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1e5be9aa44dca3f4b1547dd44a10e7d0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d1e416433d7189ca1e16ec3b52c8015a = $(`<div id="html_d1e416433d7189ca1e16ec3b52c8015a" style="width: 100.0%; height: 100.0%;">          <b>SK Nibong</b>          </div>`)[0];
+                popup_1e5be9aa44dca3f4b1547dd44a10e7d0.setContent(html_d1e416433d7189ca1e16ec3b52c8015a);
+            
+        
+
+        marker_49e0f72aeaddac4625673062cad0ea5e.bindPopup(popup_1e5be9aa44dca3f4b1547dd44a10e7d0)
+        ;
+
+        
+    
+    
+                marker_49e0f72aeaddac4625673062cad0ea5e.setIcon(icon_c4ae4bba8a6dd17358d6c88bcb3c0fdb);
+            
+    
+            var marker_ae6039177fbda19981623c8baa644e2d = L.marker(
+                [5.14607, 102.96355],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var icon_8ef318850904bbcfc5c8ff6003fbcf99 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "pink",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_96ebb024d6af12df1a3dd29820c80e49 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1002f6329fa495567da026610abf164e = $(`<div id="html_1002f6329fa495567da026610abf164e" style="width: 100.0%; height: 100.0%;">          <b>SMK Matang</b>          </div>`)[0];
+                popup_96ebb024d6af12df1a3dd29820c80e49.setContent(html_1002f6329fa495567da026610abf164e);
+            
+        
+
+        marker_ae6039177fbda19981623c8baa644e2d.bindPopup(popup_96ebb024d6af12df1a3dd29820c80e49)
+        ;
+
+        
+    
+    
+                marker_ae6039177fbda19981623c8baa644e2d.setIcon(icon_8ef318850904bbcfc5c8ff6003fbcf99);
+            
+    
+            var circle_marker_426aab57b9191b7c67a7ebed8be312de = L.circleMarker(
+                [4.88099, 103.03073],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_e356e6548984f9c477b1cb714ba90ec3 = L.marker(
+                [4.88099, 103.03073],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_a601c2d10d92e18e310823c7c8ec1a65 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 11px;\n                font-weight: bold;\n                color: black;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 3px;\n\n                width: auto;\n\n                text-align: center;\n\n                white-space: nowrap;\n\n            \"\u003e\n\n                Kg Peneh\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_e356e6548984f9c477b1cb714ba90ec3.setIcon(div_icon_a601c2d10d92e18e310823c7c8ec1a65);
+            
+    
+            var poly_line_fb2b556163a544074a9f15780f569622 = L.polyline(
+                [[4.88099, 103.03073], [4.88108, 103.02984]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            poly_line_fb2b556163a544074a9f15780f569622.bindTooltip(
+                `<div>
+                     
+
+        Kg Peneh → Masjid Kg Peneh
+
+        | 500 people
+
+        | 0.10 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_db2e535ba754ce981fcd7eb8c1039263 = L.polyline(
+                [[4.88099, 103.03073], [4.88108, 103.02984]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 15}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_0efd0e32096bd285d22bf7175446dbd3 = L.marker(
+                [4.881035, 103.03028499999999],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_165dc5fa4b168d6f464ca9b0a47ae886 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 12px;\n\n                font-weight: bold;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 2px;\n\n                text-align: center;\n\n            \"\u003e\n\n                500\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_0efd0e32096bd285d22bf7175446dbd3.setIcon(div_icon_165dc5fa4b168d6f464ca9b0a47ae886);
+            
+    
+            var circle_marker_6516178eebcd1e5fd1b2167883fc0f53 = L.circleMarker(
+                [4.90008, 103.05824],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_6ebbc216f2846e6c5683c7602ad1565d = L.marker(
+                [4.90008, 103.05824],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_4ef0864610dd5cc36cb0d916d1c82422 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 11px;\n                font-weight: bold;\n                color: black;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 3px;\n\n                width: auto;\n\n                text-align: center;\n\n                white-space: nowrap;\n\n            \"\u003e\n\n                Kg Lubuk Periuk\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_6ebbc216f2846e6c5683c7602ad1565d.setIcon(div_icon_4ef0864610dd5cc36cb0d916d1c82422);
+            
+    
+            var poly_line_d912da9a6e4d8adad4a0aba25c809fd4 = L.polyline(
+                [[4.90008, 103.05824], [4.88687, 103.04358]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            poly_line_d912da9a6e4d8adad4a0aba25c809fd4.bindTooltip(
+                `<div>
+                     
+
+        Kg Lubuk Periuk → SK Lubuk Periuk
+
+        | 300 people
+
+        | 2.19 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_f6a26037241e4ea1a6358259e38549e5 = L.polyline(
+                [[4.90008, 103.05824], [4.88687, 103.04358]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 15}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_3c2022977b145e1a9c83fe07a5eb0534 = L.marker(
+                [4.8934750000000005, 103.05091],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_28fe5453d56c75acc782648560d1ce78 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 12px;\n\n                font-weight: bold;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 2px;\n\n                text-align: center;\n\n            \"\u003e\n\n                300\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_3c2022977b145e1a9c83fe07a5eb0534.setIcon(div_icon_28fe5453d56c75acc782648560d1ce78);
+            
+    
+            var circle_marker_2f0f3aad5810c40232e0c3aed4528c3f = L.circleMarker(
+                [4.96752, 102.9705],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_f552e8bc57d9d9b50b7d69aed97391ea = L.marker(
+                [4.96752, 102.9705],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_649291cc1400ea580899d76c8aa4fc03 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 11px;\n                font-weight: bold;\n                color: black;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 3px;\n\n                width: auto;\n\n                text-align: center;\n\n                white-space: nowrap;\n\n            \"\u003e\n\n                Kg Sekayu\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_f552e8bc57d9d9b50b7d69aed97391ea.setIcon(div_icon_649291cc1400ea580899d76c8aa4fc03);
+            
+    
+            var poly_line_a503ccfef9477191a2c2b59ba187f969 = L.polyline(
+                [[4.96752, 102.9705], [4.96787, 102.99788]],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "darkred", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            poly_line_a503ccfef9477191a2c2b59ba187f969.bindTooltip(
+                `<div>
+                     
+
+        Kg Sekayu → Balai Raya Kg Cheting
+
+        | 330 people
+
+        | 3.04 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_7cab7aa1621147fe53dd32b9f4498e3d = L.polyline(
+                [[4.96752, 102.9705], [4.96787, 102.99788]],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "darkred", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 15}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_f2bd1fe222f78ba62f85ef64d65739a2 = L.marker(
+                [4.967695, 102.98419],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_9d8bccc6ea40956d014c55894d858b44 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 12px;\n\n                font-weight: bold;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 2px;\n\n                text-align: center;\n\n            \"\u003e\n\n                330\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_f2bd1fe222f78ba62f85ef64d65739a2.setIcon(div_icon_9d8bccc6ea40956d014c55894d858b44);
+            
+    
+            var circle_marker_4f5bfdbfdcb79a334abb9765fad77cbf = L.circleMarker(
+                [4.96867, 102.99811],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_35b1d0ad3a20a5cdf005f52816a7b70e = L.marker(
+                [4.96867, 102.99811],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_83bbc5fb13f517196dbbb3ad3531f235 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 11px;\n                font-weight: bold;\n                color: black;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 3px;\n\n                width: auto;\n\n                text-align: center;\n\n                white-space: nowrap;\n\n            \"\u003e\n\n                Kg Cheting\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_35b1d0ad3a20a5cdf005f52816a7b70e.setIcon(div_icon_83bbc5fb13f517196dbbb3ad3531f235);
+            
+    
+            var poly_line_d94319ae478f85aa8d199d9fa274daa5 = L.polyline(
+                [[4.96867, 102.99811], [4.99581, 102.99558]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            poly_line_d94319ae478f85aa8d199d9fa274daa5.bindTooltip(
+                `<div>
+                     
+
+        Kg Cheting → Balai Raya Kg Pelandan
+
+        | 230 people
+
+        | 3.01 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_30cf09568f54203877e598df833280f0 = L.polyline(
+                [[4.96867, 102.99811], [4.99581, 102.99558]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 15}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_55673a8e2a354b8616a8fdc8eb0ee1ba = L.marker(
+                [4.98224, 102.99684500000001],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_dfffc5a7286f063875ab49e53b884b65 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 12px;\n\n                font-weight: bold;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 2px;\n\n                text-align: center;\n\n            \"\u003e\n\n                230\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_55673a8e2a354b8616a8fdc8eb0ee1ba.setIcon(div_icon_dfffc5a7286f063875ab49e53b884b65);
+            
+    
+            var circle_marker_b572c849e8ec2d30db70896e1beac2d6 = L.circleMarker(
+                [4.96867, 102.99811],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_ae32162406ffd673239c5854cdfd0628 = L.marker(
+                [4.96867, 102.99811],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_43d0b6704d30a3bb2cfeda730c63f5de = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 11px;\n                font-weight: bold;\n                color: black;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 3px;\n\n                width: auto;\n\n                text-align: center;\n\n                white-space: nowrap;\n\n            \"\u003e\n\n                Kg Cheting\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_ae32162406ffd673239c5854cdfd0628.setIcon(div_icon_43d0b6704d30a3bb2cfeda730c63f5de);
+            
+    
+            var poly_line_ec6c61d47490e842a439fb43170c5f8e = L.polyline(
+                [[4.96867, 102.99811], [4.96787, 102.99788]],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "darkred", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            poly_line_ec6c61d47490e842a439fb43170c5f8e.bindTooltip(
+                `<div>
+                     
+
+        Kg Cheting → Balai Raya Kg Cheting
+
+        | 20 people
+
+        | 0.09 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_6536a72cc90b2e3a1f28cdd992f159c4 = L.polyline(
+                [[4.96867, 102.99811], [4.96787, 102.99788]],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "darkred", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 15}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_8d8d1a5ef1597baddaceff6868000c72 = L.marker(
+                [4.96827, 102.997995],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_e432fdffe907b27f62ae5b85ecd87c23 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 12px;\n\n                font-weight: bold;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 2px;\n\n                text-align: center;\n\n            \"\u003e\n\n                20\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_8d8d1a5ef1597baddaceff6868000c72.setIcon(div_icon_e432fdffe907b27f62ae5b85ecd87c23);
+            
+    
+            var circle_marker_cd419105bbdd6123aadc252fc52af266 = L.circleMarker(
+                [5.01821, 102.992],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_a609c8545f69cf597a748d37894cd383 = L.marker(
+                [5.01821, 102.992],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_48619dee2208920164881706d76d0129 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 11px;\n                font-weight: bold;\n                color: black;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 3px;\n\n                width: auto;\n\n                text-align: center;\n\n                white-space: nowrap;\n\n            \"\u003e\n\n                Kg Menjing\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_a609c8545f69cf597a748d37894cd383.setIcon(div_icon_48619dee2208920164881706d76d0129);
+            
+    
+            var poly_line_d72254669e7cd1a51a2a189e44864fb9 = L.polyline(
+                [[5.01821, 102.992], [4.99581, 102.99558]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            poly_line_d72254669e7cd1a51a2a189e44864fb9.bindTooltip(
+                `<div>
+                     
+
+        Kg Menjing → Balai Raya Kg Pelandan
+
+        | 200 people
+
+        | 2.51 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_6a66890fa2b9191e7cd1a503d2f17aa6 = L.polyline(
+                [[5.01821, 102.992], [4.99581, 102.99558]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 15}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_f46a01b77a177d990229bba3098fb31f = L.marker(
+                [5.007009999999999, 102.99379],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_9835d787529e5954755ed876afaf4475 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 12px;\n\n                font-weight: bold;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 2px;\n\n                text-align: center;\n\n            \"\u003e\n\n                200\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_f46a01b77a177d990229bba3098fb31f.setIcon(div_icon_9835d787529e5954755ed876afaf4475);
+            
+    
+            var circle_marker_8f4125edb47f5cb55102c2cb91e48ae5 = L.circleMarker(
+                [5.14732, 102.96081],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_fa2a981a5b85f58557c77314915526b8 = L.marker(
+                [5.14732, 102.96081],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_af815b66f33f8f657fa1b9fc80f7e827 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 11px;\n                font-weight: bold;\n                color: black;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 3px;\n\n                width: auto;\n\n                text-align: center;\n\n                white-space: nowrap;\n\n            \"\u003e\n\n                Kg Matang\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_fa2a981a5b85f58557c77314915526b8.setIcon(div_icon_af815b66f33f8f657fa1b9fc80f7e827);
+            
+    
+            var poly_line_0b3ef7baaf137286f1ece649f7a8d182 = L.polyline(
+                [[5.14732, 102.96081], [5.14607, 102.96355]],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "pink", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            poly_line_0b3ef7baaf137286f1ece649f7a8d182.bindTooltip(
+                `<div>
+                     
+
+        Kg Matang → SMK Matang
+
+        | 350 people
+
+        | 0.33 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_7c9dad8d0dc3864a6c92e06b8ad290fa = L.polyline(
+                [[5.14732, 102.96081], [5.14607, 102.96355]],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "pink", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 15}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_b6f6d18f9d6203d27b52db0ee6e1df48 = L.marker(
+                [5.146694999999999, 102.96217999999999],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_47c8bd679d399d9510760494e9e8a8ea = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 12px;\n\n                font-weight: bold;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 2px;\n\n                text-align: center;\n\n            \"\u003e\n\n                350\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_b6f6d18f9d6203d27b52db0ee6e1df48.setIcon(div_icon_47c8bd679d399d9510760494e9e8a8ea);
+            
+    
+            var circle_marker_badbfbe11bee7809dbfda539ce521729 = L.circleMarker(
+                [5.14669, 102.94883],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_de770caaade93c1ba2d1c35a43d1a559 = L.marker(
+                [5.14669, 102.94883],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_24d0e3e24aa85971ce9a100ec7743c11 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 11px;\n                font-weight: bold;\n                color: black;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 3px;\n\n                width: auto;\n\n                text-align: center;\n\n                white-space: nowrap;\n\n            \"\u003e\n\n                Kg Kepah\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_de770caaade93c1ba2d1c35a43d1a559.setIcon(div_icon_24d0e3e24aa85971ce9a100ec7743c11);
+            
+    
+            var poly_line_82ecc0351a2521f919a72793af5a9db6 = L.polyline(
+                [[5.14669, 102.94883], [5.14607, 102.96355]],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "pink", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            poly_line_82ecc0351a2521f919a72793af5a9db6.bindTooltip(
+                `<div>
+                     
+
+        Kg Kepah → SMK Matang
+
+        | 250 people
+
+        | 1.63 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_163dd49b33a6977bb940f9433ce08b9f = L.polyline(
+                [[5.14669, 102.94883], [5.14607, 102.96355]],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "pink", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 15}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_879ee63b63fcae5cb12a12c5960e49c2 = L.marker(
+                [5.146380000000001, 102.95618999999999],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_246dede27d4e37340e8b232965c2a917 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 12px;\n\n                font-weight: bold;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 2px;\n\n                text-align: center;\n\n            \"\u003e\n\n                250\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_879ee63b63fcae5cb12a12c5960e49c2.setIcon(div_icon_246dede27d4e37340e8b232965c2a917);
+            
+    
+            var circle_marker_ce45748df3278663ffcedae3204623ae = L.circleMarker(
+                [5.16259, 102.91316],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_dff04e7d11d18affcb8231db30ca7d76 = L.marker(
+                [5.16259, 102.91316],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_79b7a4848908ad5fcef5b5d04c34bbb4 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 11px;\n                font-weight: bold;\n                color: black;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 3px;\n\n                width: auto;\n\n                text-align: center;\n\n                white-space: nowrap;\n\n            \"\u003e\n\n                Kg Kuala Ping\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_dff04e7d11d18affcb8231db30ca7d76.setIcon(div_icon_79b7a4848908ad5fcef5b5d04c34bbb4);
+            
+    
+            var poly_line_abbafd12f38d520a22e63646fd1205c7 = L.polyline(
+                [[5.16259, 102.91316], [5.16796, 102.90057]],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "cadetblue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            poly_line_abbafd12f38d520a22e63646fd1205c7.bindTooltip(
+                `<div>
+                     
+
+        Kg Kuala Ping → Dewan Kg Tok Lawit
+
+        | 300 people
+
+        | 1.52 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_550696ce34a0baca89db195f755e47be = L.polyline(
+                [[5.16259, 102.91316], [5.16796, 102.90057]],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "cadetblue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 15}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_49de68d17e5d8a6b050fafe867872dd2 = L.marker(
+                [5.165274999999999, 102.90686500000001],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_d498cb9a6d38e7d4b23aa07ce5bde118 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 12px;\n\n                font-weight: bold;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 2px;\n\n                text-align: center;\n\n            \"\u003e\n\n                300\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_49de68d17e5d8a6b050fafe867872dd2.setIcon(div_icon_d498cb9a6d38e7d4b23aa07ce5bde118);
+            
+    
+            var circle_marker_f68ba008f9397c2eab75105ca41b1ecc = L.circleMarker(
+                [4.99238, 103.06763],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_a8a396d231c06ff2c48c38f38c2f269a = L.marker(
+                [4.99238, 103.06763],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_906bb65783a00a211f8ed313345613c8 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 11px;\n                font-weight: bold;\n                color: black;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 3px;\n\n                width: auto;\n\n                text-align: center;\n\n                white-space: nowrap;\n\n            \"\u003e\n\n                Kg Pengkalan Ajal\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_a8a396d231c06ff2c48c38f38c2f269a.setIcon(div_icon_906bb65783a00a211f8ed313345613c8);
+            
+    
+            var poly_line_12303ef2e39c64fcab36976f0c3f2a9d = L.polyline(
+                [[4.99238, 103.06763], [4.99466, 103.06782]],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "darkgreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            poly_line_12303ef2e39c64fcab36976f0c3f2a9d.bindTooltip(
+                `<div>
+                     
+
+        Kg Pengkalan Ajal → SK Kua
+
+        | 230 people
+
+        | 0.25 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_f49687d2e4be29565919c496ef129abe = L.polyline(
+                [[4.99238, 103.06763], [4.99466, 103.06782]],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "darkgreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 15}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_f2fb6b71b0968aaed1d1adf3dc70082b = L.marker(
+                [4.99352, 103.067725],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_a6ec1496623517b3a7695b4c95b99876 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 12px;\n\n                font-weight: bold;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 2px;\n\n                text-align: center;\n\n            \"\u003e\n\n                230\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_f2fb6b71b0968aaed1d1adf3dc70082b.setIcon(div_icon_a6ec1496623517b3a7695b4c95b99876);
+            
+    
+            var circle_marker_a0617e2462b3823c36edc75546f0f0ec = L.circleMarker(
+                [5.16421, 102.92788],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_be2d763b7ab92907c049f46c3b64d158 = L.marker(
+                [5.16421, 102.92788],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_e3a3b0438d4b6fdd7b43a223c72ee5eb = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 11px;\n                font-weight: bold;\n                color: black;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 3px;\n\n                width: auto;\n\n                text-align: center;\n\n                white-space: nowrap;\n\n            \"\u003e\n\n                Kg Tengkawang\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_be2d763b7ab92907c049f46c3b64d158.setIcon(div_icon_e3a3b0438d4b6fdd7b43a223c72ee5eb);
+            
+    
+            var poly_line_628fab69d2336f27717a036a1149d09d = L.polyline(
+                [[5.16421, 102.92788], [5.16796, 102.90057]],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "cadetblue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            poly_line_628fab69d2336f27717a036a1149d09d.bindTooltip(
+                `<div>
+                     
+
+        Kg Tengkawang → Dewan Kg Tok Lawit
+
+        | 300 people
+
+        | 3.06 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_e829351bacc6bf43d39acf1ff62ecf3a = L.polyline(
+                [[5.16421, 102.92788], [5.16796, 102.90057]],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "cadetblue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 15}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_5b15f932240aecff57fdeff7098a05bb = L.marker(
+                [5.166085, 102.914225],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_79a54e6a1b32e3b12cd9cf9754457cdb = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 12px;\n\n                font-weight: bold;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 2px;\n\n                text-align: center;\n\n            \"\u003e\n\n                300\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_5b15f932240aecff57fdeff7098a05bb.setIcon(div_icon_79a54e6a1b32e3b12cd9cf9754457cdb);
+            
+    
+            var circle_marker_f36fd8889e6fbb41acb1786ccf12cb37 = L.circleMarker(
+                [5.16512, 102.90154],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_c6a3336acebfbc7e51b6e7b540cff484 = L.marker(
+                [5.16512, 102.90154],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_c61472e0d890632156b47efa31e571c6 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 11px;\n                font-weight: bold;\n                color: black;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 3px;\n\n                width: auto;\n\n                text-align: center;\n\n                white-space: nowrap;\n\n            \"\u003e\n\n                Kg Tok Lawit\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_c6a3336acebfbc7e51b6e7b540cff484.setIcon(div_icon_c61472e0d890632156b47efa31e571c6);
+            
+    
+            var poly_line_cf5ca8513612b55747d8cd04221c34be = L.polyline(
+                [[5.16512, 102.90154], [5.16796, 102.90057]],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "cadetblue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            poly_line_cf5ca8513612b55747d8cd04221c34be.bindTooltip(
+                `<div>
+                     
+
+        Kg Tok Lawit → Dewan Kg Tok Lawit
+
+        | 50 people
+
+        | 0.33 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_276942c7af159e126fc511d38fe4766a = L.polyline(
+                [[5.16512, 102.90154], [5.16796, 102.90057]],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "cadetblue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 15}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_817a7106479e1ac51dcea4d52825060d = L.marker(
+                [5.1665399999999995, 102.901055],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_b6c1d64db1ddc15f5e268141709eca44 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 12px;\n\n                font-weight: bold;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 2px;\n\n                text-align: center;\n\n            \"\u003e\n\n                50\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_817a7106479e1ac51dcea4d52825060d.setIcon(div_icon_b6c1d64db1ddc15f5e268141709eca44);
+            
+    
+            var circle_marker_42d1424888c1579b8a28cce68c943374 = L.circleMarker(
+                [5.16512, 102.90154],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_10bcc4f39eac15a5431119343c67341d = L.marker(
+                [5.16512, 102.90154],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_e383cfb0e494ff92dfcb9b3b7d74057b = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 11px;\n                font-weight: bold;\n                color: black;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 3px;\n\n                width: auto;\n\n                text-align: center;\n\n                white-space: nowrap;\n\n            \"\u003e\n\n                Kg Tok Lawit\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_10bcc4f39eac15a5431119343c67341d.setIcon(div_icon_e383cfb0e494ff92dfcb9b3b7d74057b);
+            
+    
+            var poly_line_0f839b2efddc8853459a43d7d648da28 = L.polyline(
+                [[5.16512, 102.90154], [5.14607, 102.96355]],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "pink", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            poly_line_0f839b2efddc8853459a43d7d648da28.bindTooltip(
+                `<div>
+                     
+
+        Kg Tok Lawit → SMK Matang
+
+        | 50 people
+
+        | 7.19 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_6a224bef04fc8775577294e0dad88015 = L.polyline(
+                [[5.16512, 102.90154], [5.14607, 102.96355]],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "pink", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 15}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_e39c8abbb443f562b9d0b6e8ff467c42 = L.marker(
+                [5.155595, 102.932545],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_d3c9b2c4085751c25f46eaa82eff2e94 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 12px;\n\n                font-weight: bold;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 2px;\n\n                text-align: center;\n\n            \"\u003e\n\n                50\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_e39c8abbb443f562b9d0b6e8ff467c42.setIcon(div_icon_d3c9b2c4085751c25f46eaa82eff2e94);
+            
+    
+            var circle_marker_728e23181748303bf68fe7e413e9c2d7 = L.circleMarker(
+                [5.18513, 103.0039],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_267b572126223bfb7417ba7b606f0e61 = L.marker(
+                [5.18513, 103.0039],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_07d96bb9c63754e6ee2fcc546e001ed6 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 11px;\n                font-weight: bold;\n                color: black;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 3px;\n\n                width: auto;\n\n                text-align: center;\n\n                white-space: nowrap;\n\n            \"\u003e\n\n                Kg Bukit Tadok\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_267b572126223bfb7417ba7b606f0e61.setIcon(div_icon_07d96bb9c63754e6ee2fcc546e001ed6);
+            
+    
+            var poly_line_76a5d85e8c535f1836e919bde035b2d7 = L.polyline(
+                [[5.18513, 103.0039], [5.15652, 102.98744]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            poly_line_76a5d85e8c535f1836e919bde035b2d7.bindTooltip(
+                `<div>
+                     
+
+        Kg Bukit Tadok → SK Nibong
+
+        | 195 people
+
+        | 3.65 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_4990947b6b713ebe7a02ede7e006f4b2 = L.polyline(
+                [[5.18513, 103.0039], [5.15652, 102.98744]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 15}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_6f9a64363dcba25011ddc96df27711c2 = L.marker(
+                [5.170825000000001, 102.99567],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_1ca2bc3bb6ed563b63c4aaf5f78d0e19 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 12px;\n\n                font-weight: bold;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 2px;\n\n                text-align: center;\n\n            \"\u003e\n\n                195\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_6f9a64363dcba25011ddc96df27711c2.setIcon(div_icon_1ca2bc3bb6ed563b63c4aaf5f78d0e19);
+            
+    
+            var circle_marker_c67fbcab9853041da2600c8dd511c4da = L.circleMarker(
+                [5.16309, 102.99213],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_a06316a1a4b4258d3572caadc51b98df = L.marker(
+                [5.16309, 102.99213],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_0093e0c35d1282d9e1ab11809b8c5512 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 11px;\n                font-weight: bold;\n                color: black;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 3px;\n\n                width: auto;\n\n                text-align: center;\n\n                white-space: nowrap;\n\n            \"\u003e\n\n                Kg Nibong\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_a06316a1a4b4258d3572caadc51b98df.setIcon(div_icon_0093e0c35d1282d9e1ab11809b8c5512);
+            
+    
+            var poly_line_4ed16b5ebbaef92d82a3de8bc57d0943 = L.polyline(
+                [[5.16309, 102.99213], [5.15652, 102.98744]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            poly_line_4ed16b5ebbaef92d82a3de8bc57d0943.bindTooltip(
+                `<div>
+                     
+
+        Kg Nibong → SK Nibong
+
+        | 300 people
+
+        | 0.89 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_6a19ced5615179445294ceeee31d7ea4 = L.polyline(
+                [[5.16309, 102.99213], [5.15652, 102.98744]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 15}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_80ce22d0a61d7b356a767ce47bb97401 = L.marker(
+                [5.159805, 102.98978500000001],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_85806cc4cd889cfcd21beb5504cd0936 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 12px;\n\n                font-weight: bold;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 2px;\n\n                text-align: center;\n\n            \"\u003e\n\n                300\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_80ce22d0a61d7b356a767ce47bb97401.setIcon(div_icon_85806cc4cd889cfcd21beb5504cd0936);
+            
+    
+            var circle_marker_aac0b18b55bda42f7fb9441e9bca1490 = L.circleMarker(
+                [5.16927, 103.01151],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_c1e820f9e2ce82c5281155fc545f5a3c = L.marker(
+                [5.16927, 103.01151],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_d62510102b9fc79d658f2f7ae5b52738 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 11px;\n                font-weight: bold;\n                color: black;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 3px;\n\n                width: auto;\n\n                text-align: center;\n\n                white-space: nowrap;\n\n            \"\u003e\n\n                Kg Paloh Nyior\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_c1e820f9e2ce82c5281155fc545f5a3c.setIcon(div_icon_d62510102b9fc79d658f2f7ae5b52738);
+            
+    
+            var poly_line_b2c45590c63c48338d7d005fae7d220d = L.polyline(
+                [[5.16927, 103.01151], [5.15652, 102.98744]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            poly_line_b2c45590c63c48338d7d005fae7d220d.bindTooltip(
+                `<div>
+                     
+
+        Kg Paloh Nyior → SK Nibong
+
+        | 250 people
+
+        | 3.02 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_c82982ba451290e76e8e9e10390c42ed = L.polyline(
+                [[5.16927, 103.01151], [5.15652, 102.98744]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 15}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_ee392048445d52fc625b299176014cba = L.marker(
+                [5.162895000000001, 102.999475],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_112c6af7abc0c78db6bca2cad0dcac1f = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 12px;\n\n                font-weight: bold;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 2px;\n\n                text-align: center;\n\n            \"\u003e\n\n                250\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_ee392048445d52fc625b299176014cba.setIcon(div_icon_112c6af7abc0c78db6bca2cad0dcac1f);
+            
+    
+            var circle_marker_80c76b5c024f09c313c60bc4013e448b = L.circleMarker(
+                [5.18541, 102.84063],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_ff6afc13a2e7c860229a88f3fd42849a = L.marker(
+                [5.18541, 102.84063],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_68b7a1bf042f128c2de7d58dbedab6d8 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 11px;\n                font-weight: bold;\n                color: black;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 3px;\n\n                width: auto;\n\n                text-align: center;\n\n                white-space: nowrap;\n\n            \"\u003e\n\n                Kg Basung\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_ff6afc13a2e7c860229a88f3fd42849a.setIcon(div_icon_68b7a1bf042f128c2de7d58dbedab6d8);
+            
+    
+            var poly_line_9a4354f68cf8571a9533ebd89688eed0 = L.polyline(
+                [[5.18541, 102.84063], [5.16796, 102.90057]],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "cadetblue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 7}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            poly_line_9a4354f68cf8571a9533ebd89688eed0.bindTooltip(
+                `<div>
+                     
+
+        Kg Basung → Dewan Kg Tok Lawit
+
+        | 175 people
+
+        | 6.92 km
+
+        
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_fad8bd4b84c13008d9ce1579e4382411 = L.polyline(
+                [[5.18541, 102.84063], [5.16796, 102.90057]],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "cadetblue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.18, "smoothFactor": 1.0, "stroke": true, "weight": 15}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var marker_b61014c784c599e3849fb9f3930d6081 = L.marker(
+                [5.176685, 102.8706],
+                {
+}
+            ).addTo(map_75940b47b093cf0ac409e7d37e3e7902);
+        
+    
+            var div_icon_c958e580664791dbcbb1dbc94c8a8b58 = L.divIcon({
+  "html": "\n\n            \u003cdiv style=\"\n\n                font-size: 12px;\n\n                font-weight: bold;\n\n                background-color: white;\n\n                border: 1px solid black;\n\n                border-radius: 5px;\n\n                padding: 2px;\n\n                text-align: center;\n\n            \"\u003e\n\n                175\n\n            \u003c/div\u003e\n\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_b61014c784c599e3849fb9f3930d6081.setIcon(div_icon_c958e580664791dbcbb1dbc94c8a8b58);
+            
+</script>
+</html>
